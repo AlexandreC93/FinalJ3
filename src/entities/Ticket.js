@@ -34,7 +34,7 @@ module.exports = new EntitySchema({
         tags: {
             target: 'Tag',
             type: 'many-to-many',
-            joinTable: true, // This creates the junction table
+            joinTable: true,
             inverseSide: 'tickets',
         },
     },
